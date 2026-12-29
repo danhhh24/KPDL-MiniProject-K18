@@ -1,0 +1,17 @@
+# Python & Virtual Environments (tuyệt đối không đẩy lên repo nộp bài)
+venv/
+.venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints & caches
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
